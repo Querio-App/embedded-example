@@ -97,4 +97,4 @@ uv run pytest
 
 ## SDK docs
 
-https://docs.querio.ai/sdk
+https://docs.querio.ai/embed/sdk
