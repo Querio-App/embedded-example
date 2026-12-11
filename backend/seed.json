@@ -1,0 +1,43 @@
+{
+  "users": [
+    {"id": "u_alex", "name": "Alex Morgan", "email": "alex.morgan@example.com", "title": "Head of Operations", "department": "Operations", "role": "admin", "monthly_quota": 1000},
+    {"id": "u_sam", "name": "Sam Patel", "email": "sam.patel@example.com", "title": "Sales Manager", "department": "Sales", "role": "user", "monthly_quota": 600},
+    {"id": "u_jordan", "name": "Jordan Lee", "email": "jordan.lee@example.com", "title": "Account Executive", "department": "Sales", "role": "user", "monthly_quota": 300},
+    {"id": "u_taylor", "name": "Taylor Kim", "email": "taylor.kim@example.com", "title": "Finance Director", "department": "Finance", "role": "admin", "monthly_quota": 800},
+    {"id": "u_casey", "name": "Casey Rivers", "email": "casey.rivers@example.com", "title": "Financial Analyst", "department": "Finance", "role": "user", "monthly_quota": 500},
+    {"id": "u_robin", "name": "Robin Diaz", "email": "robin.diaz@example.com", "title": "Marketing Lead", "department": "Marketing", "role": "user", "monthly_quota": 500},
+    {"id": "u_drew", "name": "Drew Novak", "email": "drew.novak@example.com", "title": "Support Manager", "department": "Support", "role": "user", "monthly_quota": 400}
+  ],
+  "questions": {
+    "Operations": [
+      "How many orders did we ship each month this year?",
+      "Which regions have the slowest average delivery time?",
+      "Show a monthly line chart of order volume over the last 12 months",
+      "What tables can you see?"
+    ],
+    "Sales": [
+      "What was total revenue by month this year?",
+      "Who are our top 10 customers by revenue?",
+      "Show orders by region as a bar chart",
+      "Which products sold the most units last quarter?"
+    ],
+    "Finance": [
+      "What was total revenue by month this year?",
+      "How does revenue this quarter compare to the same quarter last year?",
+      "What is the average order value by month?",
+      "Which customers have the largest outstanding balances?"
+    ],
+    "Marketing": [
+      "How many new customers did we acquire each month?",
+      "Which customer segments generate the most revenue?",
+      "Show revenue by sales channel as a bar chart",
+      "What is the repeat purchase rate by month?"
+    ],
+    "Support": [
+      "How many orders were returned each month?",
+      "Which products have the highest return rate?",
+      "Show orders by region as a bar chart",
+      "How many customers placed more than one order this year?"
+    ]
+  }
+}
